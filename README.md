@@ -20,7 +20,7 @@ Kumpulan laporan dan file proyek praktikum Jaringan Komputer, mulai dari analisi
 
 19 node, 18 link.
 
-![Topologi Modul 2](https://i.imgur.com/zLYAdvo.png)
+![Pembagian subnet Modul 2](https://i.imgur.com/fQzhChA.png)
 
 - Pembagian subnet dan konfigurasi routing antar node
 - Akses internet untuk seluruh node
